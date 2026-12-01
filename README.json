@@ -63,7 +63,7 @@
                 "open_issues": 24,
                 "owner": "AlexanderKoch-Koch",
                 "repo": "low_cost_robot",
-                "stars": 3422,
+                "stars": 3423,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -84,7 +84,7 @@
                 "open_issues": 24,
                 "owner": "AlexanderKoch-Koch",
                 "repo": "low_cost_robot",
-                "stars": 3422,
+                "stars": 3423,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -105,7 +105,7 @@
                 "open_issues": 24,
                 "owner": "AlexanderKoch-Koch",
                 "repo": "low_cost_robot",
-                "stars": 3422,
+                "stars": 3423,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -122,11 +122,11 @@
                 "id": 1376769300,
                 "language": "Python",
                 "license": "CC-BY-4.0",
-                "last_commit": "2026-11-25T07:34:58Z",
+                "last_commit": "2026-11-30T20:48:28Z",
                 "open_issues": 5,
                 "owner": "roboninecom",
                 "repo": "SO-ARM102",
-                "stars": 389,
+                "stars": 401,
                 "topics": [
                   "3d-printing",
                   "imitation-learning",
@@ -159,11 +159,11 @@
                 "id": 1376769300,
                 "language": "Python",
                 "license": "CC-BY-4.0",
-                "last_commit": "2026-11-25T07:34:58Z",
+                "last_commit": "2026-11-30T20:48:28Z",
                 "open_issues": 5,
                 "owner": "roboninecom",
                 "repo": "SO-ARM102",
-                "stars": 389,
+                "stars": 401,
                 "topics": [
                   "3d-printing",
                   "imitation-learning",
@@ -196,11 +196,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T21:10:11Z",
-                "open_issues": 1076,
+                "last_commit": "2026-12-01T03:41:40Z",
+                "open_issues": 1078,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29157,
+                "stars": 29181,
                 "topics": []
               },
               "first_seen": "2026-10-11T21:51:05.143Z"
@@ -581,7 +581,7 @@
                 "open_issues": 33,
                 "owner": "apirrone",
                 "repo": "Open_Duck_Mini",
-                "stars": 4811,
+                "stars": 4821,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -602,7 +602,7 @@
                 "open_issues": 33,
                 "owner": "apirrone",
                 "repo": "Open_Duck_Mini",
-                "stars": 4811,
+                "stars": 4821,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -623,7 +623,7 @@
                 "open_issues": 33,
                 "owner": "apirrone",
                 "repo": "Open_Duck_Mini",
-                "stars": 4811,
+                "stars": 4821,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -749,7 +749,7 @@
                 "open_issues": 0,
                 "owner": "upkie",
                 "repo": "upkie_parts",
-                "stars": 8,
+                "stars": 9,
                 "topics": [
                   "3d-printing",
                   "cad",
@@ -776,7 +776,7 @@
                 "open_issues": 6,
                 "owner": "upkie",
                 "repo": "upkie",
-                "stars": 470,
+                "stars": 472,
                 "topics": [
                   "legged-robots",
                   "locomotion",
@@ -931,7 +931,7 @@
                 "open_issues": 23,
                 "owner": "pollen-robotics",
                 "repo": "AmazingHand",
-                "stars": 2580,
+                "stars": 2584,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -952,7 +952,7 @@
                 "open_issues": 23,
                 "owner": "pollen-robotics",
                 "repo": "AmazingHand",
-                "stars": 2580,
+                "stars": 2584,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -980,7 +980,7 @@
                 "open_issues": 7,
                 "owner": "menloresearch",
                 "repo": "asimov-1",
-                "stars": 1607,
+                "stars": 1609,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -1026,7 +1026,7 @@
                 "open_issues": 8,
                 "owner": "HybridRobotics",
                 "repo": "berkeley-humanoid-lite",
-                "stars": 2258,
+                "stars": 2280,
                 "topics": [
                   "berkeley-humanoids"
                 ]
@@ -1237,7 +1237,7 @@
                 "open_issues": 2,
                 "owner": "hshi74",
                 "repo": "toddlerbot",
-                "stars": 811,
+                "stars": 812,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -1258,7 +1258,7 @@
                 "open_issues": 1,
                 "owner": "Rhoban",
                 "repo": "microban",
-                "stars": 727,
+                "stars": 732,
                 "topics": [
                   "diy",
                   "electronics",
@@ -1568,8 +1568,8 @@
                 "id": 1149586616,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T18:57:29Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-30T21:44:12Z",
+                "open_issues": 11,
                 "owner": "Agroecology-Lab",
                 "repo": "Sowbot",
                 "stars": 107,
@@ -1649,7 +1649,7 @@
                 "language": "HTML",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-06T20:27:13Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "nasa-jpl",
                 "repo": "open-source-rover",
                 "stars": 9812,
@@ -1851,7 +1851,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:01:36.332Z",
+    "last_updated": "2026-12-01T08:29:35.084Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome robots that are open source",
@@ -1863,7 +1863,7 @@
       "open_issues": 0,
       "owner": "stephane-caron",
       "repo": "awesome-open-source-robots",
-      "stars": 326,
+      "stars": 329,
       "topics": [
         "awesome",
         "awesome-list",
