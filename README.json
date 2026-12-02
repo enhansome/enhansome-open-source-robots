@@ -126,7 +126,7 @@
                 "open_issues": 5,
                 "owner": "roboninecom",
                 "repo": "SO-ARM102",
-                "stars": 401,
+                "stars": 405,
                 "topics": [
                   "3d-printing",
                   "imitation-learning",
@@ -163,7 +163,7 @@
                 "open_issues": 5,
                 "owner": "roboninecom",
                 "repo": "SO-ARM102",
-                "stars": 401,
+                "stars": 405,
                 "topics": [
                   "3d-printing",
                   "imitation-learning",
@@ -196,11 +196,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T03:41:40Z",
-                "open_issues": 1078,
+                "last_commit": "2026-12-02T14:19:17Z",
+                "open_issues": 1060,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29181,
+                "stars": 29207,
                 "topics": []
               },
               "first_seen": "2026-10-11T21:51:05.143Z"
@@ -221,7 +221,7 @@
                 "open_issues": 5,
                 "owner": "AngelLM",
                 "repo": "Thor",
-                "stars": 1667,
+                "stars": 1669,
                 "topics": [
                   "3d-printed",
                   "diy",
@@ -337,7 +337,7 @@
                 "open_issues": 4,
                 "owner": "open-dynamic-robot-initiative",
                 "repo": "open_robot_actuator_hardware",
-                "stars": 1536,
+                "stars": 1537,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -578,10 +578,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-01-31T10:28:29Z",
-                "open_issues": 33,
+                "open_issues": 34,
                 "owner": "apirrone",
                 "repo": "Open_Duck_Mini",
-                "stars": 4821,
+                "stars": 4826,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -599,10 +599,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-01-31T10:28:29Z",
-                "open_issues": 33,
+                "open_issues": 34,
                 "owner": "apirrone",
                 "repo": "Open_Duck_Mini",
-                "stars": 4821,
+                "stars": 4826,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -620,10 +620,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-01-31T10:28:29Z",
-                "open_issues": 33,
+                "open_issues": 34,
                 "owner": "apirrone",
                 "repo": "Open_Duck_Mini",
-                "stars": 4821,
+                "stars": 4826,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -776,7 +776,7 @@
                 "open_issues": 6,
                 "owner": "upkie",
                 "repo": "upkie",
-                "stars": 472,
+                "stars": 474,
                 "topics": [
                   "legged-robots",
                   "locomotion",
@@ -813,7 +813,7 @@
                 "open_issues": 2,
                 "owner": "ferrolho",
                 "repo": "rotary-inverted-pendulum",
-                "stars": 112,
+                "stars": 113,
                 "topics": [
                   "control-theory",
                   "furuta-pendulum",
@@ -843,7 +843,7 @@
                 "open_issues": 2,
                 "owner": "ferrolho",
                 "repo": "rotary-inverted-pendulum",
-                "stars": 112,
+                "stars": 113,
                 "topics": [
                   "control-theory",
                   "furuta-pendulum",
@@ -873,7 +873,7 @@
                 "open_issues": 2,
                 "owner": "ferrolho",
                 "repo": "rotary-inverted-pendulum",
-                "stars": 112,
+                "stars": 113,
                 "topics": [
                   "control-theory",
                   "furuta-pendulum",
@@ -931,7 +931,7 @@
                 "open_issues": 23,
                 "owner": "pollen-robotics",
                 "repo": "AmazingHand",
-                "stars": 2584,
+                "stars": 2586,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -952,7 +952,7 @@
                 "open_issues": 23,
                 "owner": "pollen-robotics",
                 "repo": "AmazingHand",
-                "stars": 2584,
+                "stars": 2586,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -976,11 +976,11 @@
                 "id": 1204739178,
                 "language": "Python",
                 "license": "CERN-OHL-S-2.0",
-                "last_commit": "2026-11-18T09:13:29Z",
+                "last_commit": "2026-12-02T12:02:11Z",
                 "open_issues": 7,
                 "owner": "menloresearch",
                 "repo": "asimov-1",
-                "stars": 1609,
+                "stars": 1608,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -1026,7 +1026,7 @@
                 "open_issues": 8,
                 "owner": "HybridRobotics",
                 "repo": "berkeley-humanoid-lite",
-                "stars": 2280,
+                "stars": 2286,
                 "topics": [
                   "berkeley-humanoids"
                 ]
@@ -1184,7 +1184,7 @@
                 "language": "Jupyter Notebook",
                 "license": null,
                 "last_commit": "2021-12-06T18:19:35Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "poppy-project",
                 "repo": "poppy-humanoid",
                 "stars": 1111,
@@ -1209,7 +1209,7 @@
                 "language": "Jupyter Notebook",
                 "license": null,
                 "last_commit": "2021-12-06T18:19:35Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "poppy-project",
                 "repo": "poppy-humanoid",
                 "stars": 1111,
@@ -1237,7 +1237,7 @@
                 "open_issues": 2,
                 "owner": "hshi74",
                 "repo": "toddlerbot",
-                "stars": 812,
+                "stars": 813,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -1258,7 +1258,7 @@
                 "open_issues": 1,
                 "owner": "Rhoban",
                 "repo": "microban",
-                "stars": 732,
+                "stars": 737,
                 "topics": [
                   "diy",
                   "electronics",
@@ -1355,7 +1355,7 @@
                 "open_issues": 0,
                 "owner": "hidro-iri",
                 "repo": "Borinot",
-                "stars": 25,
+                "stars": 26,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -1376,7 +1376,7 @@
                 "open_issues": 0,
                 "owner": "hidro-iri",
                 "repo": "Borinot",
-                "stars": 25,
+                "stars": 26,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -1453,7 +1453,7 @@
                 "open_issues": 4,
                 "owner": "open-dynamic-robot-initiative",
                 "repo": "open_robot_actuator_hardware",
-                "stars": 1536,
+                "stars": 1537,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -1544,7 +1544,7 @@
                 "open_issues": 4,
                 "owner": "open-dynamic-robot-initiative",
                 "repo": "open_robot_actuator_hardware",
-                "stars": 1536,
+                "stars": 1537,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:53.826Z"
@@ -1568,8 +1568,8 @@
                 "id": 1149586616,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:44:12Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-02T12:04:37Z",
+                "open_issues": 10,
                 "owner": "Agroecology-Lab",
                 "repo": "Sowbot",
                 "stars": 107,
@@ -1652,7 +1652,7 @@
                 "open_issues": 18,
                 "owner": "nasa-jpl",
                 "repo": "open-source-rover",
-                "stars": 9812,
+                "stars": 9814,
                 "topics": [
                   "diy",
                   "hardware",
@@ -1851,7 +1851,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:29:35.084Z",
+    "last_updated": "2026-12-02T15:02:39.537Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome robots that are open source",
